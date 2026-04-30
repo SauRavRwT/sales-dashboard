@@ -1,4 +1,45 @@
-# Getting Started with Create React App
+# Sales Dashboard
+
+A React-based sales dashboard that displays real-time analytics from Firebase Realtime Database.
+
+## Features
+
+- Real-time sales data visualization
+- Revenue and transaction tracking
+- Customer analytics
+- Low stock alerts
+- Recent transactions view
+
+## Setup
+
+1. Clone the repository
+2. Install dependencies: `npm install`
+3. Set up Firebase:
+   - Create a Firebase project at https://console.firebase.google.com/
+   - Enable Realtime Database
+   - Copy your Firebase config to `.env` (see `env.example`)
+4. Add your sales data to Firebase Realtime Database under `/canteen_database`
+5. Run the app: `npm start`
+
+## Data Structure
+
+The app expects data in the following format:
+```json
+{
+  "sale_id": 123,
+  "date": "2024-01-15",
+  "user_id": "user123",
+  "item_id": "item456",
+  "quantity_sold": 2,
+  "line_total": 50.00,
+  "stock_quantity": 10,
+  "price": 25.00,
+  "username": "John Doe",
+  "email": "john@example.com"
+}
+```
+
+## Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
